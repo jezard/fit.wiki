@@ -1,0 +1,1 @@
+This is/was my first attempt at this kind of thing - as it turns out I probably didn't approach it correctly, but learned a lot in the process and had fun! You might find this [https://github.com/tormoder/fit](https://github.com/tormoder/fit) more suitable - I'll be certainly having a good look at it!
